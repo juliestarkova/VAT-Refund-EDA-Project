@@ -1,0 +1,21 @@
+# Python - dočasné soubory
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Power BI a Office - dočasné a zamčené soubory
+~$*
+*.tmp
+*.pbix.copy
+
+# Systémové soubory
+.DS_Store
+Thumbs.db
+
+# Data - ignorujeme raw data, pokud bys je omylem chtěla nahrát
+data/raw/
+*.xlsx
+*.csv
+!02_sql_logic/data_source/*.csv
